@@ -43,7 +43,8 @@ svg { flex: none; width: 1.15em; height: 1.15em; fill: none; stroke: currentColo
 .intro { padding-inline: var(--edge) }
 h1, h2 { font-family: var(--display); font-weight: 600; line-height: 1.02; letter-spacing: -.067em; text-wrap: balance }
 h1 { font-size: clamp(52px, 6.8vw, 114px); letter-spacing: -.059em }
-h1 br { display: none }
+h1 > span { white-space: nowrap }
+h1 .highlight { background: linear-gradient(var(--yellow), var(--yellow)) left 86% / 100% .16em no-repeat }
 .dot { color: transparent; position: relative }
 .dot::after { content: ''; position: absolute; width: .155em; height: .155em; border-radius: 100%; background: var(--yellow); bottom: .195em; left: .05em }
 .lead, .closing p {
@@ -201,11 +202,11 @@ dialog::backdrop { background: #17171870; backdrop-filter: blur(12px); -webkit-b
 }
 @media (min-width: 961px) and (min-aspect-ratio: 3/2) {
   .mast { padding-block: clamp(17px, 2.55vh, 32px) }
-  .hero { padding-top: clamp(30px, 5.1vh, 76px) }
-  h1 { font-size: clamp(60px, min(6.8vw, 11.3vh), 114px) }
+  .hero { padding-top: clamp(20px, 3.8vh, 76px) }
+  h1 { font-size: clamp(54px, min(6.8vw, 9.3vh), 114px) }
   .lead { margin-top: clamp(15px, 2.45vh, 25px); font-size: clamp(18px, min(1.53vw, 2.65vh), 25px) }
   .intro .actions { margin-top: clamp(20px, 3.3vh, 34px) }
-  .gallery { margin-top: clamp(40px, 6.1vh, 75px); width: min(85%, 132vh, 1260px) }
+  .gallery { margin-top: clamp(33px, 5.25vh, 75px); width: min(85%, 119vh, 1260px) }
 }
 @media (max-width: 960px) {
   .gallery { width: 93% }
@@ -228,8 +229,7 @@ dialog::backdrop { background: #17171870; backdrop-filter: blur(12px); -webkit-b
   .mast:has([aria-expanded=true]) nav { display: grid; gap: 0 }
   .mast nav a { padding-block: 14px }
   .hero { padding-top: clamp(53px, 8vh, 82px); padding-bottom: 70px }
-  h1 { font-size: clamp(40px, 11vw, 72px); letter-spacing: -.06em; line-height: 1 }
-  h1 br { display: initial }
+  h1 { font-size: clamp(40px, 11vw, 72px); letter-spacing: -.06em; line-height: 1.07 }
   .lead, .closing p { font-size: clamp(17px, 3.1vw, 20px); max-width: 25em; line-height: 1.4 }
   .actions { gap: 9px; flex-wrap: wrap }
   .button { padding: 0 18px; min-height: 47px; font-size: 15px }
