@@ -62,6 +62,9 @@ h1 .highlight { background: linear-gradient(var(--yellow), var(--yellow)) left 8
 .primary svg { stroke-width: 2.2 }
 .secondary { background: #fff; border: 1px solid #dcdcdc; box-shadow: 0 1px 2px #00000005 }
 .secondary svg { width: 1.27em; height: 1.27em; margin-left: -.18em }
+.mac-download { display: flex; align-items: center; justify-content: center; flex-wrap: wrap; gap: 0 12px; margin-top: 9px; font-size: 13px; letter-spacing: -.01em; color: var(--soft) }
+.mac-download a { display: inline-flex; align-items: center; min-height: 40px; gap: 7px; color: var(--ink); font-size: 14px; font-weight: 560 }
+.mac-download a svg { width: 17px; height: 17px; stroke-width: 1.7 }
 .gallery {
   position: relative;
   isolation: isolate;
@@ -186,7 +189,7 @@ dialog::backdrop { background: #17171870; backdrop-filter: blur(12px); -webkit-b
 #bars span { top: calc(100% + 6px); color: #524d6e }
 
 @media (hover: hover) {
-  nav a:hover, .links a:hover { text-decoration: underline; text-underline-offset: 4px }
+  nav a:hover, .links a:hover, .mac-download a:hover { text-decoration: underline; text-underline-offset: 4px }
   .web:hover { background: #3c3b39 }
   .primary:hover { background: #ffd957 }
   .secondary:hover, .dismiss:hover { background: #eeeeec; color: #171718 }
